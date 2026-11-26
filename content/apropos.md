@@ -7,4 +7,4 @@
 :align: left
 ```
 \
-Je suis étudiant(e) en bachelor en **[nom du programme]** à l'**UNIL**, avec un intérêt particulier pour **[domaine principal / spécialisation]**.
+Je suis étudiante en bachelor en **Géographie, environnement et société** à l'**UNIL**, avec un intérêt particulier pour la géographie urbaine et sociale, les dynamiques territoriales et les enjeux de mobilité durable..
