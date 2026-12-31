@@ -95,7 +95,7 @@ En somme, les cellules proches des arrêts sont en moyenne plus densément peupl
 
 Pour faciliter la recherche, l’accès, l’interopérabilité et la réutilisation des données (principes FAIR), le GeoPackage distingue les couches sources, intermédiaires, d’entrée et de résultats. Les métadonnées des principales couches précisent leur provenance, leur contenu et leurs conditions d’utilisation. Le modèle QGIS, le notebook Python, le fichier d’environnement et le README documentent les étapes de reproduction.
 
-Téléchargement du projet complet : \[Insérer le lien de partage OneDrive\]
+Téléchargement du projet complet : \[https://unils-my.sharepoint.com/:u:/r/personal/nina_devito_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fnina%5Fdevito%5Funil%5Fch%2FDocuments%2FDeVito%5FNina%5Fprojet%2Ezip&parent=%2Fpersonal%2Fnina%5Fdevito%5Funil%5Fch%2FDocuments&share=cQqiMyLTYzr8Tb7NQ%2DyI%2DjLAEgUDFTC4%5Fc8lucfT%2DHuH8Ep%2DDw]
 
 ## Annexe
 
