@@ -97,6 +97,21 @@ Pour faciliter la recherche, l’accès, l’interopérabilité et la réutilisa
 
 Téléchargement du projet complet : \[https://unils-my.sharepoint.com/:u:/r/personal/nina_devito_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fnina%5Fdevito%5Funil%5Fch%2FDocuments%2FDeVito%5FNina%5Fprojet%2Ezip&parent=%2Fpersonal%2Fnina%5Fdevito%5Funil%5Fch%2FDocuments&share=cQqiMyLTYzr8Tb7NQ%2DyI%2DjLAEgUDFTC4%5Fc8lucfT%2DHuH8Ep%2DDw]
 
+## 5. Déclaration d'utilisation d'IA
+
+Dans le cadre de ce projet individuel, l'intelligence artificielle (ChatGPT, OpenAI) a été utilisée comme un outil d'accompagnement méthodologique, technique et rédactionnel. Son utilisation a notamment porté sur la génération et la correction de codes Python, la résolution de difficultés techniques dans QGIS, la relecture et correction du rapport ainsi que sa mise en forme via Markdown et sa publication.
+
+| Activité | None | Minimal | Targeted | Collaborative | Majority |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Brainstorming | | | | X | |
+| Research/Comprehension | | | X | | |
+| Programming/Analysis | | | | | X |
+| Writing/Editing | | | X | | |
+| Proofreading | | | | X | |
+| Formatting | | | | X | |
+| Design | | | X | | |
+| Translation | X | | | | |
+
 ## Annexe
 
 ![Schéma des prétraitements géographiques](img/schema.png)
